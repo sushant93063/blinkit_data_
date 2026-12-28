@@ -9,7 +9,7 @@ import seaborn as sns
 
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
-RAW = DATA_DIR / "blinkit_raw_data.csv"
+RAW = DATA_DIR / "blinkit_row_data.csv"
 CLEAN = DATA_DIR / "blinkit_clean_data.csv"
 
 st.set_page_config(page_title="Blinkit Retail Analytics", page_icon="🛒", layout="wide")
