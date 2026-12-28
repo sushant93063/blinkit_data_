@@ -41,7 +41,7 @@ df = pd.DataFrame({
     "Item_Weight": item_weight,
     "Item_Visibility": item_visiblity,
     "Item_MRP": item_mrp,
-    "discount_Rate ": discount,
+    "Discount_Rate": discount,
     "Outlet_Identifier": [f"OUT{n:03d}" for n in rng.integers(1, 101, N_ROWS)],
     "Outlet_Establishment_Year": outlet_year,
     "Outlet_Size": outlet_size,
