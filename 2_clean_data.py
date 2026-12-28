@@ -10,7 +10,7 @@ DATA_DIR.mkdir(parents=True, exist_ok=True)
 REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Correct raw and cleaned file paths
-source = DATA_DIR / "blinkit_raw_data.csv"
+source = DATA_DIR / "blinkit_row_data.csv"
 target = DATA_DIR / "blinkit_clean_data.csv"
 
 if not source.exists():
